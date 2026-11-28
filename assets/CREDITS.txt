@@ -1,0 +1,7 @@
+Component photos are from Wikimedia Commons (free-licensed files). File titles:
+Arduino Uno - R3.jpg; Soil moisture sensor.JPG; Módulo Driver de Motor Ponte H L298N (Vista Superior).png;
+A few Jumper Wires.jpg; FF Jumper Wires.jpg; Breadboard.JPG; Nine Volt Battery.JPG; Wall-Wart-AC-Adapter.jpg
+Find each file page on commons.wikimedia.org to see the author and exact license.
+
+To use your OWN photo of the water pump or tubing, save it as assets/pump.jpg or assets/tubing.jpg.
+It replaces the drawing automatically.
